@@ -1,5 +1,7 @@
 # Conheça Minas Gerais
 
+![Conheça Minas Gerais](conheca-minas.jpg)
+
 ## Guia de Cidades, Cultura, História e Turismo Mineiro
 
 Minas Gerais é um dos estados mais ricos em história, cultura, tradições e belezas naturais do Brasil. Seus municípios guardam características únicas, desde cidades históricas e destinos turísticos até pequenas localidades cheias de histórias e tradições.
